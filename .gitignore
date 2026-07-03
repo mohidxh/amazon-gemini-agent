@@ -1,0 +1,8 @@
+# Ignore secret environment variables
+.env
+
+# Ignore your local database storage files
+chroma_db/
+
+# Ignore massive raw dataset spreadsheets
+*.csv
